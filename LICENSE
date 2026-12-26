@@ -1,0 +1,15 @@
+Blue binary release
+Copyright (c) 2026 Woodster. All rights reserved.
+
+You may use these binaries and library files for any purpose, and you may
+redistribute unmodified copies of the whole package, including this file.
+Programs you write and compile with them are yours.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR
+IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM IT.
+
+The GCC runtime libraries in bin/ (libm2*, libstdc++, libgcc_s) are not
+covered by the terms above. They are under GPL version 3 with the GCC Runtime
+Library Exception (see COPYING3 and COPYING.RUNTIME). They are unmodified from
+GCC 16.1.0, whose source is at
+https://gcc.gnu.org/pub/gcc/releases/gcc-16.1.0/
